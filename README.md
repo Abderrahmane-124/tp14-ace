@@ -64,6 +64,6 @@ SOAPCompteApp/
 | URL | `http://10.0.2.2:8082/services/ws` |
 | Méthodes | `getComptes`, `createCompte`, `deleteCompte` |
 
-## 👨‍💻 Auteur
+## Capture d'ecran
+<img width="466" height="946" alt="image" src="https://github.com/user-attachments/assets/a7f4215f-899d-433c-aa9d-d7b2a2797f74" />
 
-TP réalisé dans le cadre du cours **Architecture Composants d'Entreprise** - 5IIR
